@@ -40,6 +40,11 @@ class MainActivity : AppCompatActivity() {
         root.addView(TextView(this).apply {
             text = "WizCaller"; textSize = 32f
             setTextColor(Color.rgb(0,120,80)); gravity = Gravity.CENTER
+        })     
+        root.addView(TextView(this).apply {
+            text = "by Wisdom Akachukwu Nwite"; textSize = 16f
+            setTextColor(Color.GRAY); gravity = Gravity.CENTER
+            setPadding(0, 0, 0, 20)
         })
         root.addView(Button(this).apply {
             text = "Set as Default Phone App"
