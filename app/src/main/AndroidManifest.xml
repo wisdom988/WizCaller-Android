@@ -13,7 +13,7 @@
     <application
         android:label="WizCaller"
         android:icon="@android:drawable/sym_action_call"
-        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
 
         <activity
             android:name=".MainActivity"
