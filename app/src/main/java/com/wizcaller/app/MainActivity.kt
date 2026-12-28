@@ -37,16 +37,15 @@ class MainActivity : AppCompatActivity() {
             setPadding(40, 50, 40, 30)
             setBackgroundColor(Color.WHITE)
         }
-        root.addView(TextView(this).apply {
-            text = "WizCaller"; textSize = 32f
-            setTextColor(Color.rgb(0,120,80)); gravity = Gravity.CENTER
-        })     
-        root.addView(TextView(this).apply {
-            text = "by Wisdom Akachukwu Nwite"; textSize = 16f
-            setTextColor(Color.GRAY); gravity = Gravity.CENTER
-            setPadding(0, 0, 0, 20)
-        })
-        root.addView(Button(this).apply {
+              val title = TextView(this).apply {
+            text = "WizCaller  • FREE"; textSize = 32f; setTextColor(Color.rgb(0,120,255)); gravity = Gravity.START; setTypeface(null, Typeface.BOLD)
+              }  
+                      root.addView(title)
+                val byline = TextView(this).apply {
+            text = "by Wisdom Akachukwu Nwite"; textSize = 14f; setTextColor(Color.GRAY); gravity = Gravity.START
+        }
+        root.addView(byline)
+                  root.addView(Button(this).apply {  
             text = "Set as Default Phone App"
             setOnClickListener {
                 try {
@@ -106,8 +105,9 @@ class MainActivity : AppCompatActivity() {
         root.addView(TextView(this).apply {
             text = "Contacts"; textSize = 22f; setPadding(0,35,0,10)
         })
-        val searchBox = EditText(this).apply {
+                val searchBox = EditText(this).apply {
             hint = "🔍 Search name or number"; textSize = 18f; setSingleLine(true)
+            setBackgroundColor(Color.rgb(240,240,240)); setPadding(35,30,35,30)
         }
         root.addView(searchBox)
 
